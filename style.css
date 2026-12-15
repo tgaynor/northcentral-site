@@ -18,6 +18,10 @@ p.lead,p b{font-weight:500}
 a{color:inherit;text-decoration:underline;text-decoration-color:var(--rule);text-decoration-thickness:1px;text-underline-offset:.2em;transition:text-decoration-color .2s}
 a:hover{text-decoration-color:var(--ink)}
 
+/* simple bulleted list */
+.portfolio{margin:-.6em 0 1.3em 1.2em}
+.portfolio li{font-size:clamp(18px,1.55vw,22px);line-height:1.5;letter-spacing:-.008em;margin-bottom:.2em;padding-left:.2em}
+
 h2{font-family:var(--sans);font-weight:400;font-size:13px;color:var(--soft);margin:2.2em 0 1.1em}
 
 /* plain entries: a name, then a sentence */
